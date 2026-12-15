@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="440" viewBox="0 0 960 440" font-family="Arial, sans-serif">
+<title>Adding a mute button with four independent tools</title>
+<rect x="0" y="0" width="960" height="440" rx="14" fill="#050403" stroke="none" stroke-width="1"/>
+<g transform="translate(0 4)">
+<g transform="translate(36 30)"><path d="M5 4H40Q46 4 46 10V29Q46 35 40 35H23L12 45V35H6Q0 35 0 29V10Q0 4 5 4Z M12 16H34M12 24H25" fill="none" stroke="#ff994d" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/></g>
+<text x="110" y="63" font-size="28" font-weight="700" fill="#ff994d" >Jam</text><text x="326" y="45" font-size="25" font-weight="700" fill="#f5f1ed" >Challenge the idea</text><text x="326" y="78" font-size="22" font-weight="400" fill="#c8c0b9" >“If I mute a thread, should a mention still reach me?”</text></g>
+<path d="M32 112H928" fill="none" stroke="#312c27" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/><g transform="translate(0 112)">
+<g transform="translate(36 30)"><path d="M7 46V2H31L42 13V46Z M30 3V14H41 M15 23H33M15 31H33M15 39H24" fill="none" stroke="#7fb8c4" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/></g>
+<text x="110" y="63" font-size="28" font-weight="700" fill="#7fb8c4" >Corpus</text><text x="326" y="45" font-size="25" font-weight="700" fill="#f5f1ed" >Write the spec</text><text x="326" y="78" font-size="22" font-weight="400" fill="#c8c0b9" >Mute replies, but keep alerts for direct mentions.</text></g>
+<path d="M32 220H928" fill="none" stroke="#312c27" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/><g transform="translate(0 220)">
+<g transform="translate(36 30)"><path d="M23 10V22 M5 34V22H41V34" fill="none" stroke="#b5a6d6" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/><circle cx="23" cy="6" r="6" fill="#b5a6d6" stroke="none" stroke-width="1"/><circle cx="5" cy="40" r="6" fill="#b5a6d6" stroke="none" stroke-width="1"/><circle cx="41" cy="40" r="6" fill="#b5a6d6" stroke="none" stroke-width="1"/></g>
+<text x="110" y="63" font-size="28" font-weight="700" fill="#b5a6d6" >Composition</text><text x="326" y="45" font-size="25" font-weight="700" fill="#f5f1ed" >Split the work</text><text x="326" y="78" font-size="22" font-weight="400" fill="#c8c0b9" >A Conductor assigns one Lead to the button, one to alerts.</text></g>
+<path d="M32 328H928" fill="none" stroke="#312c27" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/><g transform="translate(0 328)">
+<g transform="translate(36 30)"><path d="M0 24H48" fill="none" stroke="#7db8a0" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/><circle cx="25" cy="24" r="15" fill="#0c0a09" stroke="#7db8a0" stroke-width="3"/><path d="M17 24L23 30L33 19" fill="none" stroke="#7db8a0" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/></g>
+<text x="110" y="63" font-size="28" font-weight="700" fill="#7db8a0" >Tracks</text><text x="326" y="45" font-size="25" font-weight="700" fill="#f5f1ed" >Check the merge rules</text><text x="326" y="78" font-size="22" font-weight="400" fill="#c8c0b9" >Only the commit a second agent approved can merge.</text></g>
+
+</svg>
