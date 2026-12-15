@@ -20,11 +20,7 @@ Sourdaw is open source and runs in your browser or on your desktop. You can make
 
 I kept typing the same things into different chats. “What am I missing?” “Can you write that up?” “Who’s reviewing this?” Eventually I got tired of typing and made three sets of skills and a CLI.
 
-They work fine on their own. Here’s how I’d use all four to add a mute button to a discussion thread.
-
-![Jam asks if mentions should still get through. Corpus records the rule. A Composition Conductor splits the button and notification work between Leads. Tracks requires an independent review of the exact commit before merge.](assets/mute-thread.svg)
-
-[Jam](https://github.com/jcosta33/jam-skills) · [Corpus](https://github.com/jcosta33/corpus-skills) · [Composition](https://github.com/jcosta33/composition-skills) · [Tracks CLI](https://github.com/jcosta33/tracks-cli)
+I use [Jam](https://github.com/jcosta33/jam-skills) to kick ideas around, [Corpus](https://github.com/jcosta33/corpus-skills) to write up specs and [Composition](https://github.com/jcosta33/composition-skills) to split the work between agents. [Tracks](https://github.com/jcosta33/tracks-cli) gives each change its own Git worktree and checks that someone else reviewed it before it’s merged.
 
 ## Other experiments
 
