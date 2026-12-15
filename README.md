@@ -10,7 +10,7 @@ The sensible thing would’ve been to write a plugin. So naturally, I decided to
 
 That’s how Sourdaw started. It’s open source, runs in the browser and on desktop, and lets you make music with friends. You can also ask an agent to tweak the mix. If it turns out you liked the bass where it was, there’s always undo.
 
-[![The Concrete Pulse demo in Sourdaw, with Rolling Bass, Hypnotic Cells and Dub Chords on the timeline](assets/concrete-pulse-detail.jpg)](https://app.sourdaw.studio/)
+[![Sourdaw playing Concrete Pulse, with the kick, clap and hi-hats on the timeline and the master effects in the inspector](assets/sourdaw.png)](https://app.sourdaw.studio/)
 
 [Open the alpha in Chromium](https://app.sourdaw.studio/) · [Explore the studio](https://www.sourdaw.studio/) · [Read the source](https://github.com/jcosta33/sourdaw)
 
