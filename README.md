@@ -6,7 +6,7 @@ I’m an engineer at [Frontify](https://github.com/Frontify). Here’s what I’
 
 **“If I can vibe code, can I vibe mix?”**
 
-The sensible thing would’ve been to write a plugin or something, but for some reason I decided to build an entire DAW instead. Anyway, the answer is yeah, kinda.
+The sensible thing would’ve been to write a plugin or something but turns out you can't really "VSCode plugin" your way into turning a DAW into a harness so I decided to build one from scratch instead. Anyway, the answer is yeah, kinda.
 
 [![Sourdaw playing Concrete Pulse, with the kick, clap and hi-hats on the timeline and the master effects in the inspector](assets/sourdaw.png)](https://app.sourdaw.studio/)
 
