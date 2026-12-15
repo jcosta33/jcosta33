@@ -4,11 +4,13 @@ I’m an engineer at [Frontify](https://github.com/Frontify). Here’s what I’
 
 ## [Sourdaw](https://github.com/jcosta33/sourdaw)
 
-One day I wondered, **“If I can vibe code, can I vibe mix?”**
+**“If I can vibe code, can I vibe mix?”**
+
+This is the question that would do me in. Anyway, the answer is yeah, kinda.
 
 The sensible thing would’ve been to write a plugin or something, but for some reason I decided to build an entire DAW instead.
 
-Anyway, that’s Sourdaw. It’s open source and runs in your browser or on your desktop. You can make music with friends, ask an agent to turn the bass down a bit and hit undo when you realise you liked it better before.
+Sourdaw is open source and runs in your browser or on your desktop. You can make music with friends, ask an agent to turn the bass down a bit and hit undo when you realise you liked it better before.
 
 [![Sourdaw playing Concrete Pulse, with the kick, clap and hi-hats on the timeline and the master effects in the inspector](assets/sourdaw.png)](https://app.sourdaw.studio/)
 
