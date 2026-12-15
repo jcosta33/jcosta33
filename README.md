@@ -1,20 +1,24 @@
 # Hi, I’m José Costa
 
-I’m an engineer at [Frontify](https://github.com/Frontify). In my own time I build software for making music and experiment with how much of the engineering I can hand over to agents.
+I’m an engineer at [Frontify](https://github.com/Frontify). I also have a habit of turning small questions into rather large side projects.
 
 ## [Sourdaw](https://github.com/jcosta33/sourdaw)
 
-An open-source digital audio workstation for the browser and desktop. You can record, arrange and mix with other people in the same project.
+One day I caught myself wondering, **“If I can vibe code, can I vibe mix?”**
 
-One detail I care about is **undo**. If an agent changes the mix, I want to hit play, listen and undo it just as easily as if I’d moved the faders myself. Both kinds of edits go through the same project history.
+The sensible thing would’ve been to write a plugin. So naturally, I decided to build an entire digital audio workstation by myself.
 
-[![The Concrete Pulse demo in Sourdaw, with layered drum, bass and chord parts on the timeline](assets/concrete-pulse.jpg)](https://app.sourdaw.studio/)
+That’s how Sourdaw started. It’s open source, runs in the browser and on desktop, and lets you make music with friends. You can also ask an agent to tweak the mix. If it turns out you liked the bass where it was, there’s always undo.
+
+[![The Concrete Pulse demo in Sourdaw, with Rolling Bass, Hypnotic Cells and Dub Chords on the timeline](assets/concrete-pulse-detail.jpg)](https://app.sourdaw.studio/)
 
 [Open the alpha in Chromium](https://app.sourdaw.studio/) · [Explore the studio](https://www.sourdaw.studio/) · [Read the source](https://github.com/jcosta33/sourdaw)
 
 ## Working with agents
 
-I built four tools for different parts of the job. Each works on its own. Here’s how I’d use them together to add a mute button to a discussion thread.
+I kept giving coding agents the same instructions, which felt like a strange use of my time given who I was talking to. So I turned them into three sets of skills and a CLI.
+
+You can use each one on its own. Here’s how I’d put them together to add a mute button to a discussion thread.
 
 ![Jam asks if mentions should still get through. Corpus records the rule. A Composition Conductor splits the button and notification work between Leads. Tracks requires an independent review of the exact commit before merge.](assets/mute-thread.svg)
 
@@ -22,4 +26,4 @@ I built four tools for different parts of the job. Each works on its own. Here�
 
 ## Other experiments
 
-[Promptly](https://github.com/jcosta33/promptly) rewrites selected text in Chrome using a model that runs in the browser. [Client LLM](https://github.com/jcosta33/client-llm-vite) is a playground for trying language models locally with WebGPU.
+I wanted to see how much I could get a language model to do inside a browser tab. [Client LLM](https://github.com/jcosta33/client-llm-vite) is my WebGPU playground. [Promptly](https://github.com/jcosta33/promptly) lets me select a sentence in Chrome and rewrite it locally.
