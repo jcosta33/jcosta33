@@ -1,4 +1,4 @@
-# Hi, I’m José Costa
+# Hi, I’m José
 
 I’m an engineer at [Frontify](https://github.com/Frontify). Here’s what I’ve been up to in my spare time.
 
